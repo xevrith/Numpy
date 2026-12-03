@@ -40,6 +40,22 @@ print(f"Total units sold each day across all products. : {np.sum(sales,axis=0)}"
 print(f"Average daily sales for each product. : {np.round(np.mean(sales,axis=1),2)}")
 print(f"Highest Value : {np.max(sales)}")
 print(f"Lowest Value : {np.min(sales)}")
+sub_total = np.sum(sales,axis=1)
+print(f"Total revenue for each product:{sub_total * prices}")
+weekly_sales = np.sum(sales,axis=1) * prices
+print(f"the store’s total revenue for the week.{np.sum(weekly_sales)}")
 
+print("="*10,"="*10)
+print()
+print("="*10,"="*10)
 
+print(f"All sales values greater than 20. : {sales[sales > 20]}")
+total_units = np.sum(sales,axis=0)
+print(f"Products sold more than 100 units during the week. : {total_units[total_units > 100]}")
+notebook_sales = sales[0]
+print(f"Days when Notebook sales were at least 25 units. : {notebook_sales[notebook_sales < 25]}")
+print(f"products with a unit price above ₹500. : {prices[prices > 500]}")
 
+print("="*10,"="*10)
+print()
+print("="*10,"="*10)
