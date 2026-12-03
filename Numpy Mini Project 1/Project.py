@@ -59,3 +59,12 @@ print(f"products with a unit price above ₹500. : {prices[prices > 500]}")
 print("="*10,"="*10)
 print()
 print("="*10,"="*10)
+
+sales_array = sales * 1.05
+sales + sales_array
+sales[3][4] = 4
+print(f"Increase every sales value by 5%. \n{sales_array}")
+print(f"Apply a 10% discount to all prices. \n{prices * (1 - 10 / 100)}")
+print(f"Apply a 10% discount to all prices. \n{sales}")
+new_arr = sales[:,4:6]
+print(f"Friday & Saturday sales : \n{new_arr}")
